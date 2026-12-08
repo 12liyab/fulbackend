@@ -1,6 +1,6 @@
 import express from "express";
 
-i {
+im {
   create,
   deleteUser,
   getAllUsers,
