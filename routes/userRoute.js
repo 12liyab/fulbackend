@@ -1,6 +1,6 @@
 import express from "express";
 
-imp {
+impo {
   create,
   deleteUser,
   getAllUsers,
