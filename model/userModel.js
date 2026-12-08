@@ -1,4 +1,4 @@
- mongoose from "mongoose"
+i mongoose from "mongoose"
 
 const userSchema = new mongoose.Schema({
         name:{
