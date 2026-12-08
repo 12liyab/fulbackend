@@ -1,4 +1,4 @@
-imp mongoose from "mongoose"
+impo mongoose from "mongoose"
 
 const userSchema = new mongoose.Schema({
         name:{
