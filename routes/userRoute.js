@@ -1,6 +1,6 @@
 import express from "express";
 
- {
+i {
   create,
   deleteUser,
   getAllUsers,
